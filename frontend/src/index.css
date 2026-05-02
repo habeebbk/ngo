@@ -1,0 +1,29 @@
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+body {
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f3f4f6; /* light gray background */
+}
+
+/* Custom styles for cleaner inputs */
+input, select {
+  @apply w-full p-4 text-lg border-2 border-gray-200 rounded-xl focus:border-ngo-green focus:ring-0 outline-none transition-colors;
+}
+
+label {
+  @apply block mb-2 text-sm font-semibold text-gray-700;
+}
+
+.btn-primary {
+  @apply w-full py-4 bg-ngo-green text-white text-lg font-bold rounded-xl shadow-md hover:bg-ngo-dark transition-colors;
+}
+
+.btn-secondary {
+  @apply w-full py-4 bg-gray-200 text-gray-800 text-lg font-bold rounded-xl shadow-sm hover:bg-gray-300 transition-colors;
+}
